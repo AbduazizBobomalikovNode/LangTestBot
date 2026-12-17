@@ -1,5 +1,7 @@
 # LangTestBot
 
+📖 **Batafsil maqola (o'zbekcha):** [LangTestBot: ingliz tili darajasini Telegram ichida aniqlaydigan bot](https://blog.abdusoft.uz/lang-test-bot-ingliz-tili-daraja-telegram-bot)
+
 Ingliz tili bilim darajasini test orqali aniqlaydigan Telegram bot.
 
 Foydalanuvchi botni ochadi, testni yechadi va darajasini darhol biladi. Natija bazaga yoziladi, yangi kelgan odam haqida admin kanaliga xabar boradi.
